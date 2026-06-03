@@ -1,6 +1,4 @@
-# OpenCL Throughput Benchmark
-
-Runs a FMA like workload for a given size many times until it hits a set time in $\mu s$
+Runs a FMA like workload for a given size many times until it hits a set time in $\mu s$ to simulate student submissions
 
 Note that this only calculates the practical throughput after optimizing the tile sizes
 
