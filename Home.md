@@ -1,4 +1,10 @@
+# Wiki
+
 Welcome to the junkyard-autograder-bench wiki!
+
+## Project Abstract
+
+The Junkyard Project aims to repurpose old and unusable smartphones as compute units for distributed computing. One target use case is academic autograding; in the most recent offering of _Intro to Parallel Computing_, 330 students shared just 40 GPU nodes on DSMLP, and demand routinely spiked around deadlines. Student submissions don't need raw GPU power; they need a consistent, available execution environment. Repurposed smartphones fit perfectly: power-efficient, self-contained, standardized, and sourceable at near-zero cost. A dedicated phone cluster eliminates competition for shared HPC resources. This project results in a pipeline that will estimate how many phones are needed to serve a class of $n$ students without meaningful queuing delays.
 
 ## Structure of project
 ```
